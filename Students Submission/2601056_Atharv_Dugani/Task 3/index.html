@@ -1,104 +1,123 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task 3</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!-- Main navigation -->
-    <header class="navbar">
-        <a class="brand" href="#">
-            <img src="../../../Task 3/Assets/04.png" alt="">
-            <span>Skilli Travel</span>
-        </a>
+    <!-- Navbar -->
+    <nav>
+        <div id="nav-title">
+            <img src="./Assets/04.png" alt="">
+            <div>Skilli Travel</div>
+        </div>
+        <div id="nav-tabs">
+            <div>
+                <p>Home</p>
+            </div>
+            <div>
+                <p>Destinations</p>
+            </div>
+            <div>
+                <p>Packages</p>
+            </div>
+            <div>
+                <p>About</p>
+            </div>
+            <div>
+                <p>Contact</p>
+            </div>
+        </div>
+        <div id="nav-btn">Book Now</div>
+    </nav>
 
-        <nav class="nav-links" aria-label="Main navigation">
-            <a class="active" href="#">Home</a>
-            <a href="#">Destinations</a>
-            <a href="#">Packages</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </nav>
-
-        <a class="book-button" href="#">Book Now</a>
-    </header>
-
-    <!-- Hero section -->
+    <!-- Main -->
     <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Explore the World<br>with Skilli Travel</h1>
-                <p>Discover amazing destinations, curated travel<br>packages, and unforgettable experiences.</p>
-                <div class="hero-actions">
-                    <a class="explore-button" href="#">Explore Packages <span>→</span></a>
-                    <a class="contact-button" href="#">Contact Us</a>
+        <div id="main-desc">
+            <div id="main-title">Explore the World <br>with Skilli Travel</div>
+            <div id="main-p">Discover amazing destinations, curated travel <br>packages, and unforgettable experiences
+            </div>
+            <div id="main-btns">
+                <div>Explore Packages &rarr;</div>
+                <div>Contact Us</div>
+            </div>
+        </div>
+    </main>
+
+    <div id="hovering-container">
+        <div>
+            <div class="hover-block">
+                <img src="Assets/03.png" alt="">
+                <div>
+                    <p>Destination</p>
+                    <p>Where to go?</p>
                 </div>
             </div>
-        </section>
-
-        <!-- Search controls over the hero -->
-        <form class="search-bar">
-            <label class="search-field">
-                <img src="../../../Task 3/Assets/03.png" alt="">
-                <span>
-                    <strong>Destination</strong>
-                    <small>Where to go?</small>
-                </span>
-            </label>
-            <label class="search-field">
-                <img src="../../../Task 3/Assets/02.png" alt="">
-                <span>
-                    <strong>Travel Date</strong>
-                    <small>Select date</small>
-                </span>
-            </label>
-            <label class="search-field">
-                <img src="../../../Task 3/Assets/01.png" alt="">
-                <span>
-                    <strong>Travelers</strong>
-                    <small>1 Traveler</small>
-                </span>
-            </label>
-            <button type="submit">
-                <img src="../../../Task 3/Assets/05.png" alt="">
-                Search
-            </button>
-        </form>
-
-        <!-- Popular destinations -->
-        <section class="destinations">
-            <div class="section-title">
-                <span></span>
-                <h2>Popular Destinations</h2>
-                <span></span>
+            <div class="hover-block">
+                <img src="Assets/02.png" alt="">
+                <div>
+                    <p>Travel Date</p>
+                    <p>Select date</p>
+                </div>
             </div>
-
-            <div class="destination-grid">
-                <article class="destination-card lonavala">
-                    <div class="card-content">
-                        <h3>Lonavala</h3>
-                        <p><img src="../../../Task 3/Assets/06.png" alt=""> Maharashtra</p>
-                    </div>
-                    <strong class="price">₹4,999</strong>
-                </article>
-
-                <article class="destination-card goa">
-                    <div class="card-content">
-                        <h3>Goa</h3>
-                        <p><img src="../../../Task 3/Assets/06.png" alt=""> India</p>
-                    </div>
-                    <strong class="price">₹8,999</strong>
-                </article>
-
-                <article class="destination-card manali">
-                    <div class="card-content">
-                        <h3>Manali</h3>
-                        <p><img src="../../../Task 3/Assets/06.png" alt=""> Himachal Pradesh</p>
-                    </div>
-                    <strong class="price">₹12,999</strong>
-                </article>
+            <div class="hover-block">
+                <img src="Assets/01.png" alt="">
+                <div>
+                    <p>Travelers</p>
+                    <p>1 Traveler</p>
+                </div>
             </div>
-        </section>
-    </main>
+        </div>
+        <div>
+            <div>
+                <img src="Assets/05.png" alt="">
+                <p>Search</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="cards-heading">
+        <div></div>
+        <div>Popular Destinations</div>
+        <div></div>
+    </div>
+
+    <div id="card-container">
+        <div class="card">
+            <p class="card-title">Lonavala</p>
+            <div class="card-desc">
+                <div>
+                    <img src="Assets/06.png" alt="">
+                    Maharashtra
+                </div>
+                <div>₹4,999</div>
+            </div>
+        </div>
+        <div class="card">
+            <p class="card-title">Goa</p>
+            <div class="card-desc">
+                <div>
+                    <img src="Assets/06.png" alt="">
+                    India
+                </div>
+                <div>₹8,999</div>
+            </div>
+        </div>
+        <div class="card">
+            <p class="card-title">Manali</p>
+            <div class="card-desc">
+                <div>
+                    <img src="Assets/06.png" alt="">
+                    Himachal Pradesh
+                </div>
+                <div>₹12,999</div>
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>
